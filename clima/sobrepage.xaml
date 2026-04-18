@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="clima.sobrepage"
+             Title="sobrepage">
+
+
+    <VerticalStackLayout>
+
+            <Image
+         Source="foto.png"
+         WidthRequest="150"
+         HeightRequest="150"/>
+            <Label
+         HorizontalOptions="Center"
+         Text="mell"/>
+            <Button
+         x:Name="GitHubButton"
+         Text="Ir para o repositório"
+         Clicked="GitHubButton_Clicked"/>
+     </VerticalStackLayout>
+
+ 
+</ContentPage>
